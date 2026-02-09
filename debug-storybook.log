@@ -1,0 +1,12 @@
+[15:06:07.944] [INFO] [36mInitializing Storybook[39m
+[15:06:08.379] [DEBUG] Getting package.json info for C:\Users\dyego\Documents\storybook\package.json...
+[15:06:08.380] [DEBUG] Getting CLI versions from NPM for storybook...
+[15:06:08.380] [DEBUG] Executing command: npm info storybook version
+[15:06:09.302] [INFO] Adding Storybook version 10.2.8 to your project
+[15:06:09.304] [ERROR] Unable to initialize Storybook in this directory.
+
+Storybook couldn't detect a supported framework or configuration for your project. Make sure you're inside a framework project (e.g., React, Vue, Svelte, Angular, Next.js) and that its dependencies are installed.
+
+Tips:
+- Run init in an empty directory or create a new framework app first.
+- If this directory contains unrelated files, try a new directory for Storybook.
