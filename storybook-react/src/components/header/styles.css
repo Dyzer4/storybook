@@ -1,5 +1,5 @@
 *{
-    font-family: Arial, Helvetica, sans-serif;
+    font-family: var(--font);
 }
 
 header {
@@ -47,14 +47,14 @@ button:hover{
 }
 
 .btn-header1{
-    background-color: var(--btncolor1, black);
-    color: var(--fontcolor1, red);
+    background-color: var(--btncolor1);
+    color: var(--fontcolor1);
     font-weight: bold;
 }
 
 .btn-header2 {
-    background-color: var(--btncolor2, red);
-    color: var(--fontcolor2, black);
+    background-color: var(--btncolor2);
+    color: var(--fontcolor2);
     font-weight: bold;
 }
 
